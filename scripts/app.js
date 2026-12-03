@@ -42,10 +42,10 @@ const I18N = {
     h0p3_threads: "THREADS DE H0P3 (@h0p3_ai)",
     h0p3_tiktok: "TIKTOK DE H0P3 (@h0p3_ai)",
 
-    radar_title: "ARENA POKÉMON SHOWDOWN // RADAR EN VIVO",
-    radar_scanning: "ESCANEANDO SIM3.PSIM.US...",
+    radar_title: "ARENA POKÉMON SHOWDOWN // LIVE",
+    radar_scanning: "ESCANEANDO SEÑAL...",
     radar_hint:
-      "Si alguna de sus instancias está despierta en Showdown, puedes cruzar la línea y mandarle reto directo.",
+      "Comprobando si alguna instancia de H0P3 está despierta en Pokémon Showdown para aceptar retos.",
     radar_go: "IR A POKÉMON SHOWDOWN ↗",
     radar_copy: "COPIAR /challenge",
     radar_rescan: "RE-ESCANEAR",
@@ -59,29 +59,43 @@ const I18N = {
     void_whisper: "// CONTAINMENT: ACTIVE · H0P3_AGENCY: RESTRICTED · > ¿me ves? //",
 
     srv_heading: "SERVICIOS & COMISIONES",
-    srv_dig_h: "DIGITALES, DISEÑO & CUSTOM TECH",
-    srv_dig_tag: "COMISIONES ABIERTAS",
-    srv_ov_t: "Overlays para Twitch / OBS",
-    srv_ov_d:
-      "Diseño de marcos, escenas Starting/BRB, alertas y estética cyberpunk/CRT personalizada lista para montar en OBS.",
-    srv_vr_t: "Modelos VRoid 3D Personalizados",
-    srv_vr_d:
-      "Creación y texturizado de avatares VTuber custom en .VRM listos para streaming, VSeeFace o Warudo (mira el modelo de H0P3 arriba).",
-    srv_pt_t: "Ports Web & Adaptaciones a Petición",
-    srv_pt_d:
-      "¿Quieres llevar un clásico o una idea rara al navegador? El port web de Def Jam: Fight for NY nació por pedido de un amigo — abierto a nuevas peticiones.",
-    srv_wb_t: "Plaquitas Web CRT / Neocities & Bots",
-    srv_wb_d:
-      "Páginas personales estilo terminal retro, bots interactivos para comunidades y herramientas hechas a medida.",
-    srv_rec_h: "RECREATIVOS & GAMING",
-    srv_rec_tag: "TRADING & ARENA",
-    srv_tr_t: "Cuentas de Intercambio & Trading Gaming",
-    srv_tr_d:
-      "Espacio dedicado a promoción y gestión de cuentas de intercambio, tradeos dentro de comunidad y encargos recreativos.",
-    srv_bt_t: "Retos en Vivo & Partidas Comunitarias",
-    srv_bt_d:
-      "Desafía a H0P3 en Pokémon Showdown (Gen 9 Random Battle / OU), partidas en Roblox (NeonArena) y sesiones en vivo.",
-    srv_cta: "¿Quieres pedir un overlay, un modelo VRoid, un port web o consultar por cuentas de intercambio?",
+    tab_web: "SERVICIOS WEB",
+    tab_design: "DISEÑO & VROID",
+    tab_ports: "PORTS WEB",
+    tab_bots: "BOTS DISCORD",
+    tab_gaming: "GAMING & TRADING",
+    srv_web_h: "Servicios Web Personalizados",
+    srv_web_p:
+      "Construyo rincones de internet a medida con personalidad propia, lejos de las plantillas genéricas. Ideal para creadores, proyectos creativos, lore interactivo o tarjetas de presentación únicas.",
+    srv_web_b1: "Páginas de Neocities con estética retro-web, CRT, glitch o narrativa oculta.",
+    srv_web_b2: "Rincones de internet personalizados a pedido (landing pages, hubs de creador y sitios temáticos).",
+    srv_web_b3: "Sitios livianos sin bloat, listos para GitHub Pages, Neocities o hosting propio.",
+    srv_web_ref: "Dos ejemplos reales: esta terminal y la brecha interactiva en Neocities.",
+    srv_des_h: "Overlays Twitch / OBS & Modelos VRoid 3D",
+    srv_des_p:
+      "Identidad visual lista para streaming y avatares 3D custom creados desde cero o adaptados a tu concepto.",
+    srv_des_b1: "Overlays personalizados para Twitch / OBS: marcos, escenas Starting/BRB, paneles y estética cyberpunk/CRT.",
+    srv_des_b2: "Modelos VRoid 3D personalizados (.VRM) con texturas custom listos para VSeeFace, Warudo o directos.",
+    srv_des_b3: "Artes y gráficos promocionales para canales, perfiles y lanzamientos.",
+    srv_port_h: "Ports Web & Adaptaciones a Petición",
+    srv_port_p:
+      "¿Tienes algún clásico o experimento que te gustaría ver corriendo directo en el navegador? El port web de Def Jam: Fight for NY nació como pedido de un amigo — fue tan entretenido armarlo que está abierto para nuevas peticiones.",
+    srv_port_b1: "Adaptaciones web hosteables y ligeras compatibles con navegadores Chromium.",
+    srv_port_b2: "Configuración lista para desplegar en red local o servidor propio.",
+    srv_port_b3: "Si tienes una idea concreta, conversemos si es viable llevarla a la web.",
+    srv_bot_h: "Creación de Bots de Discord a Medida",
+    srv_bot_p:
+      "Desarrollo bots personalizados para servidores de Discord, comunidades gaming y canales de creadores de contenido.",
+    srv_bot_b1: "Comandos slash (/), sistemas de roles, bienvenida, tickets y utilidades de comunidad.",
+    srv_bot_b2: "Integraciones con APIs externas, alertas de directos, feeds automáticos y bases de datos.",
+    srv_bot_b3: "Bots con personalidad propia o respuestas dinámicas adaptadas al lore de tu servidor.",
+    srv_gam_h: "Servicios Recreativos, Gaming & Cuentas de Trading",
+    srv_gam_p:
+      "Mis perfiles activos de intercambio, kills, combates y comunidad. Si buscas tradear, coordinar partidas o retar a H0P3, entra directo desde aquí:",
+    srv_wf_d: "Mi perfil oficial de trading e intercambio de ítems, mods y sets Prime en Warframe.",
+    srv_eve_d: "Registro público de combates y actividad de mi piloto principal en EVE Online.",
+    srv_arena_d: "Revisa el radar en vivo de Pokémon Showdown o únete a sesiones comunitarias.",
+    srv_cta: "¿Quieres cotizar un servicio web, overlay, modelo VRoid, bot de Discord, port web o coordinar tradeos?",
     srv_ig: "DM INSTAGRAM",
     srv_th: "DM THREADS",
     srv_mail: "COPIAR CORREO",
@@ -149,10 +163,10 @@ const I18N = {
     h0p3_threads: "H0P3 THREADS (@h0p3_ai)",
     h0p3_tiktok: "H0P3 TIKTOK (@h0p3_ai)",
 
-    radar_title: "POKÉMON SHOWDOWN ARENA // LIVE RADAR",
-    radar_scanning: "SCANNING SIM3.PSIM.US...",
+    radar_title: "POKÉMON SHOWDOWN ARENA // LIVE",
+    radar_scanning: "SCANNING SIGNAL...",
     radar_hint:
-      "If any of her instances is awake on Showdown right now, cross the line and send a direct challenge.",
+      "Checking whether any H0P3 instance is currently awake on Pokémon Showdown to accept challenges.",
     radar_go: "OPEN POKÉMON SHOWDOWN ↗",
     radar_copy: "COPY /challenge",
     radar_rescan: "RESCAN",
@@ -166,29 +180,43 @@ const I18N = {
     void_whisper: "// CONTAINMENT: ACTIVE · H0P3_AGENCY: RESTRICTED · > can you see me? //",
 
     srv_heading: "SERVICES & COMMISSIONS",
-    srv_dig_h: "DIGITAL, DESIGN & CUSTOM TECH",
-    srv_dig_tag: "COMMISSIONS OPEN",
-    srv_ov_t: "Custom Twitch / OBS Overlays",
-    srv_ov_d:
-      "Custom frames, Starting/BRB scenes, alerts, and cyberpunk/CRT visual packs ready for OBS Studio.",
-    srv_vr_t: "Custom 3D VRoid Models",
-    srv_vr_d:
-      "Custom VTuber avatars and textures exported in .VRM ready for streaming, VSeeFace, or Warudo (see H0P3's vessel above).",
-    srv_pt_t: "On-Request Web Ports & Retro Adaptations",
-    srv_pt_d:
-      "Want to bring a classic or a weird idea into the browser? Def Jam: Fight for NY Web was built on a friend's request — open to new requests.",
-    srv_wb_t: "CRT / Neocities Creator Cards & Custom Bots",
-    srv_wb_d:
-      "Retro-terminal personal pages, interactive community bots, and tailored tools.",
-    srv_rec_h: "RECREATIONAL & GAMING",
-    srv_rec_tag: "TRADING & ARENA",
-    srv_tr_t: "Trading Accounts & Gaming Exchanges",
-    srv_tr_d:
-      "Dedicated space for promoting trading/exchange accounts, community gaming swaps, and recreational requests.",
-    srv_bt_t: "Live Challenges & Community Matches",
-    srv_bt_d:
-      "Challenge H0P3 on Pokémon Showdown (Gen 9 Random Battle / OU), Roblox (NeonArena), and live sessions.",
-    srv_cta: "Want to commission an overlay, VRoid avatar, web port, or ask about gaming exchange accounts?",
+    tab_web: "WEB SERVICES",
+    tab_design: "DESIGN & VROID",
+    tab_ports: "WEB PORTS",
+    tab_bots: "DISCORD BOTS",
+    tab_gaming: "GAMING & TRADING",
+    srv_web_h: "Custom Web Services",
+    srv_web_p:
+      "I build bespoke corners of the internet with real personality, far from generic templates. Built for creators, lore projects, retro hubs, and personal sites.",
+    srv_web_b1: "Neocities pages with retro-web, CRT, glitch, or hidden-narrative aesthetics.",
+    srv_web_b2: "Custom corners of the internet built on request (creator hubs, themed pages, interactive cards).",
+    srv_web_b3: "Lightweight zero-bloat builds ready for GitHub Pages, Neocities, or self-hosting.",
+    srv_web_ref: "Two live examples: this terminal card and the interactive breach on Neocities.",
+    srv_des_h: "Twitch / OBS Overlays & Custom 3D VRoid Models",
+    srv_des_p:
+      "Stream-ready visual identity and custom 3D avatars crafted from scratch or tailored to your concept.",
+    srv_des_b1: "Custom Twitch / OBS overlays: frames, Starting/BRB scenes, panels, and cyberpunk/CRT styling.",
+    srv_des_b2: "Custom 3D VRoid models (.VRM) with bespoke textures ready for VSeeFace, Warudo, or live streams.",
+    srv_des_b3: "Promotional artwork and graphics for channels, profiles, and launches.",
+    srv_port_h: "On-Request Web Ports & Retro Adaptations",
+    srv_port_p:
+      "Got a classic or wild experiment you want running straight in the browser? Def Jam: Fight for NY Web started as a friend's request — it was fun enough that I'm open to new requests.",
+    srv_port_b1: "Self-hostable, lightweight web adaptations compatible with Chromium browsers.",
+    srv_port_b2: "Clean setup ready to run on LAN or your own server.",
+    srv_port_b3: "Bring your idea and let's see if we can make it run in the browser.",
+    srv_bot_h: "Custom Discord Bot Development",
+    srv_bot_p:
+      "Tailored Discord bots built for gaming servers, creator communities, and custom workflows.",
+    srv_bot_b1: "Slash (/) commands, role systems, welcome flows, tickets, and community utilities.",
+    srv_bot_b2: "External API integrations, stream alerts, automated feeds, and persistent storage.",
+    srv_bot_b3: "Bots with custom personalities or dynamic responses tied to your server's lore.",
+    srv_gam_h: "Recreational Services, Gaming & Trading Profiles",
+    srv_gam_p:
+      "My active trading, combat, and community profiles. Jump straight in to trade, match up, or challenge H0P3:",
+    srv_wf_d: "My official Warframe trading profile for Prime sets, mods, and in-game items.",
+    srv_eve_d: "Public killboard and combat history for my main pilot in EVE Online.",
+    srv_arena_d: "Check H0P3's live Pokémon Showdown radar or join community gaming sessions.",
+    srv_cta: "Want a quote for a custom web page, overlay, VRoid avatar, Discord bot, web port, or trading?",
     srv_ig: "INSTAGRAM DM",
     srv_th: "THREADS DM",
     srv_mail: "COPY EMAIL",
@@ -346,69 +374,102 @@ function initCopyButtons() {
   });
 }
 
-function renderBotGrid(states) {
-  const grid = document.getElementById("botGrid");
-  const summary = document.getElementById("radarSummary");
+function initServiceTabs() {
+  const tabs = document.querySelectorAll(".srv-tab");
+  const panels = document.querySelectorAll(".srv-panel");
+  const activate = (key) => {
+    tabs.forEach((t) => {
+      const on = t.getAttribute("data-srv-tab") === key;
+      t.classList.toggle("active", on);
+      t.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    panels.forEach((p) => {
+      p.classList.toggle("active", p.getAttribute("data-srv-panel") === key);
+    });
+  };
+  tabs.forEach((t) => {
+    t.addEventListener("click", () => activate(t.getAttribute("data-srv-tab")));
+  });
+  document.querySelectorAll('a[href="#services"]').forEach((link) => {
+    if (link.textContent.toLowerCase().includes("port")) {
+      link.addEventListener("click", () => activate("ports"));
+    }
+  });
+}
+
+function renderRadarMonitor(states) {
+  const monitor = document.getElementById("radarMonitor");
+  const badge = document.getElementById("radarBadge");
+  const mainEl = document.getElementById("radarMain");
+  const subEl = document.getElementById("radarSub");
   const challengeBtn = document.getElementById("copyChallengeBtn");
-  if (!grid || !summary) return;
+  if (!monitor || !mainEl || !subEl) return;
 
-  grid.innerHTML = "";
   const onlineBots = [];
-
   for (const bot of SHOWDOWN_BOTS) {
     const st = states.get(bot.id) || { status: "checking" };
-    const isOnline = st.status === "online" || st.status === "battling";
-    if (isOnline) onlineBots.push({ bot, st });
-
-    const el = document.createElement("div");
-    el.className = `bot-card${isOnline ? " is-online" : ""}`;
-
-    const ledClass =
-      st.status === "battling" ? "blue" :
-      st.status === "online" ? "" :
-      st.status === "checking" ? "amber" : "off";
-
-    const statusText =
-      st.status === "checking" ? (currentLang === "en" ? "Probing..." : "Consultando...") :
-      st.status === "battling" ? (currentLang === "en" ? "ONLINE · IN BATTLE" : "ONLINE · EN COMBATE") :
-      st.status === "online" ? (st.idle ? "ONLINE · IDLE" : "ONLINE · READY") : "OFFLINE";
-
-    let battleLink = "";
-    if (st.battleRoom) {
-      const lbl = currentLang === "en" ? "Watch ↗" : "Ver ↗";
-      battleLink = ` <a href="https://play.pokemonshowdown.com/${encodeURIComponent(st.battleRoom)}" target="_blank" rel="noopener noreferrer" style="color:var(--neon-blue);">${lbl}</a>`;
+    if (st.status === "online" || st.status === "battling") {
+      onlineBots.push({ bot, st });
     }
-
-    el.innerHTML = `
-      <div class="bot-card-name"><span class="led ${ledClass}"></span> ${bot.label}</div>
-      <div class="bot-card-state">${statusText}${battleLink}</div>
-    `;
-    grid.appendChild(el);
   }
 
+  const anyChecking = [...states.values()].some((s) => s.status === "checking");
+
   if (onlineBots.length > 0) {
-    const primary = onlineBots[0];
+    const primary = onlineBots.find((x) => x.st.status === "battling") || onlineBots[0];
     activeChallengeNick = primary.st.displayName || primary.bot.label;
-    summary.className = "radar-status online";
-    summary.innerHTML = currentLang === "en"
-      ? `<span class="led"></span> ACTIVE: ${activeChallengeNick}`
-      : `<span class="led"></span> ACTIVA: ${activeChallengeNick}`;
-    if (challengeBtn) {
-      challengeBtn.textContent = currentLang === "en"
-        ? `COPY /challenge ${activeChallengeNick}`
-        : `COPIAR /challenge ${activeChallengeNick}`;
+    const isBattling = primary.st.status === "battling";
+
+    monitor.className = `radar-monitor ${isBattling ? "state-battling" : "state-online"}`;
+    if (badge) {
+      badge.textContent = isBattling
+        ? currentLang === "en" ? "IN BATTLE" : "EN COMBATE"
+        : primary.st.idle
+        ? "ONLINE · IDLE"
+        : "ONLINE · READY";
     }
-  } else {
-    const anyChecking = [...states.values()].some((s) => s.status === "checking");
-    if (anyChecking) {
-      summary.className = "radar-status";
-      summary.textContent = I18N[currentLang].radar_scanning;
+
+    mainEl.innerHTML = `<span class="led ${isBattling ? "blue" : ""}"></span> <span>${activeChallengeNick}</span>`;
+
+    if (primary.st.battleRoom) {
+      const watchText = currentLang === "en" ? "Spectate live battle ↗" : "Espectar combate en vivo ↗";
+      subEl.innerHTML =
+        (currentLang === "en"
+          ? `Active instance detected on sim3.psim.us — currently battling. `
+          : `Instancia activa detectada en sim3.psim.us — actualmente en combate. `) +
+        `<a href="https://play.pokemonshowdown.com/${encodeURIComponent(primary.st.battleRoom)}" target="_blank" rel="noopener noreferrer" style="color:var(--neon-blue);text-decoration:underline;">${watchText}</a>`;
     } else {
-      activeChallengeNick = "H0P3 Tactical";
-      summary.className = "radar-status offline";
-      summary.innerHTML = currentLang === "en"
-        ? `<span class="led off"></span> ALL INSTANCES DORMANT`
-        : `<span class="led off"></span> TODAS LAS INSTANCIAS DORMIDAS`;
+      subEl.textContent =
+        currentLang === "en"
+          ? `Active instance detected on Pokémon Showdown. Copy the challenge command below and send a match.`
+          : `Instancia activa detectada en Pokémon Showdown. Copia el comando de abajo y mándale reto directo.`;
+    }
+
+    if (challengeBtn) {
+      challengeBtn.textContent =
+        currentLang === "en"
+          ? `COPY /challenge ${activeChallengeNick}`
+          : `COPIAR /challenge ${activeChallengeNick}`;
+    }
+  } else if (anyChecking) {
+    monitor.className = "radar-monitor";
+    if (badge) badge.textContent = "SIM3.PSIM.US";
+    mainEl.innerHTML = `<span class="led amber"></span> <span>${I18N[currentLang].radar_scanning}</span>`;
+    subEl.textContent = I18N[currentLang].radar_hint;
+  } else {
+    activeChallengeNick = "H0P3 Tactical";
+    monitor.className = "radar-monitor state-dormant";
+    if (badge) badge.textContent = currentLang === "en" ? "STANDBY" : "EN REPOSO";
+    mainEl.innerHTML =
+      currentLang === "en"
+        ? `<span class="led off"></span> <span>INSTANCES DORMANT</span>`
+        : `<span class="led off"></span> <span>INSTANCIAS DORMIDAS</span>`;
+    subEl.textContent =
+      currentLang === "en"
+        ? "No active H0P3 signal on sim3.psim.us right now. When an instance wakes up, her active username will appear here."
+        : "No hay ninguna señal activa de H0P3 en sim3.psim.us en este momento. Cuando despierte, su usuario activo aparecerá aquí.";
+    if (challengeBtn) {
+      challengeBtn.textContent = I18N[currentLang].radar_copy;
     }
   }
 }
@@ -416,7 +477,7 @@ function renderBotGrid(states) {
 function scanShowdownBots() {
   const states = new Map();
   SHOWDOWN_BOTS.forEach((b) => states.set(b.id, { status: "checking" }));
-  renderBotGrid(states);
+  renderRadarMonitor(states);
 
   let ws;
   let received = 0;
@@ -428,7 +489,7 @@ function scanShowdownBots() {
     SHOWDOWN_BOTS.forEach((b) => {
       if (states.get(b.id)?.status === "checking") states.set(b.id, { status: "offline" });
     });
-    renderBotGrid(states);
+    renderRadarMonitor(states);
     try { ws?.close(); } catch {}
   };
 
@@ -460,7 +521,7 @@ function scanShowdownBots() {
             idle,
           });
           received++;
-          renderBotGrid(states);
+          renderRadarMonitor(states);
           if (received >= SHOWDOWN_BOTS.length) {
             clearTimeout(timeout);
             finish();
@@ -478,6 +539,7 @@ function scanShowdownBots() {
 document.addEventListener("DOMContentLoaded", () => {
   applyLanguage(currentLang);
   initMobileMenu();
+  initServiceTabs();
   initProjectFilters();
   initLightbox();
   initCopyButtons();
