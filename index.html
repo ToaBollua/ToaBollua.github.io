@@ -32,7 +32,6 @@
         <li><a href="#void-portal" class="void-link" data-i18n="nav_void">/0xGL1TCH</a></li>
         <li><a href="#services" data-i18n="nav_services">/SRV/COMMS</a></li>
         <li><a href="#projects" data-i18n="nav_projects">/VAR/PROJECTS</a></li>
-        <li><a href="#gallery" data-i18n="nav_gallery">/OPT/GALLERY</a></li>
         <li><a href="#socials" data-i18n="nav_socials">/NET/LINKS</a></li>
       </ul>
 
@@ -420,14 +419,22 @@
           </div>
         </article>
 
-        <!-- REPO 02: PESTILLO INTELIGENTE IOT (SIN LINK YOUTUBE) -->
+        <!-- REPO 02: PESTILLO INTELIGENTE IOT (CONSOLA ESTILIZADA, SIN FOTO) -->
         <article class="terminal-card" data-cat="dev">
           <div class="card-header-terminal">
             <span>REPO_02 // PESTILLO_IOT</span>
             <span>ESP32 + ANDROID</span>
           </div>
           <div class="card-media">
-            <img src="assets/v2/pestillo_iot.webp" alt="Prototipo físico ESP32 Pestillo Inteligente" loading="lazy">
+            <div class="card-console">
+              <span class="console-dim">~/esp32-node :: fail_secure_lock</span>
+              <span>&gt; wifi_http: 192.168.4.11:80 [OK]</span>
+              <span>&gt; hmac_sha256 + anti_replay: ACTIVE</span>
+              <span>&gt; auto_lock: 3000ms // 0 key leaks <span class="blink">_</span></span>
+              <div class="console-bars" aria-hidden="true">
+                <span style="height:60%"></span><span style="height:82%"></span><span style="height:75%"></span><span style="height:94%"></span><span style="height:88%"></span><span style="height:70%"></span><span style="height:96%"></span>
+              </div>
+            </div>
           </div>
           <div class="card-body">
             <div class="repo-path">github.com/ToaBollua/PestilloInteligente-INACAP</div>
@@ -543,50 +550,6 @@
     </div>
   </section>
 
-  <!-- /OPT/GALLERY (SOLO ARTE AUTÉNTICO, SIN IA NI DIAGRAMAS SECRETOS) -->
-  <section id="gallery" class="section-padding">
-    <div class="wrap">
-      <div class="terminal-border">
-        <div style="display:flex; justify-content:space-between; font-size:12px; color:var(--neon-green); margin-bottom:16px;">
-          <span data-i18n="gal_heading">/OPT/GALLERY/RENDER_CACHE</span>
-          <span>[READ_ONLY]</span>
-        </div>
-
-        <div class="gallery-grid">
-          <button class="gal-item" type="button" data-src="assets/v2/h0p3_vert.webp" data-title="H0P3 // H0P3vert-00">
-            <img src="assets/v2/h0p3_vert.webp" class="portrait-top" alt="H0P3vert-00" loading="lazy">
-            <div class="gal-cap"><span>H0P3vert-00</span><span>[OPEN]</span></div>
-          </button>
-
-          <button class="gal-item" type="button" data-src="assets/v2/gallery_archwp.webp" data-title="GLITCH_ENTITY_01">
-            <img src="assets/v2/gallery_archwp.webp" alt="Glitch Entity 01" loading="lazy">
-            <div class="gal-cap"><span>GLITCH_ENTITY_01</span><span>[OPEN]</span></div>
-          </button>
-
-          <button class="gal-item" type="button" data-src="assets/v2/gallery_golden.webp" data-title="GOLDEN_MASTER">
-            <img src="assets/v2/gallery_golden.webp" alt="Golden Master" loading="lazy">
-            <div class="gal-cap"><span>GOLDEN_MASTER</span><span>[OPEN]</span></div>
-          </button>
-
-          <button class="gal-item" type="button" data-src="assets/v2/gallery_dreamer.webp" data-title="NEURAL_DREAM_RENDER">
-            <img src="assets/v2/gallery_dreamer.webp" alt="Neural Dream Render" loading="lazy">
-            <div class="gal-cap"><span>NEURAL_DREAM_RENDER</span><span>[OPEN]</span></div>
-          </button>
-
-          <button class="gal-item" type="button" data-src="assets/v2/gallery_w10wp.webp" data-title="DESIGN_TEST">
-            <img src="assets/v2/gallery_w10wp.webp" alt="Design Test" loading="lazy">
-            <div class="gal-cap"><span>DESIGN_TEST</span><span>[OPEN]</span></div>
-          </button>
-
-          <button class="gal-item" type="button" data-src="assets/v2/h0p3_dashboard.webp" data-title="GLITCHPOINT_INTERFACE">
-            <img src="assets/v2/h0p3_dashboard.webp" alt="GlitchPoint Interface" loading="lazy">
-            <div class="gal-cap"><span>GLITCHPOINT_UI</span><span>[OPEN]</span></div>
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- /NET/LINKS (SIN LINKTREE) -->
   <section id="socials" class="section-padding">
     <div class="wrap">
@@ -646,17 +609,6 @@
       <span><span class="led"></span> <span class="blink">SYSTEM_ONLINE</span></span>
     </div>
   </footer>
-
-  <!-- LIGHTBOX -->
-  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Visor de imagen">
-    <div class="lightbox-box">
-      <img id="lightboxImg" src="" alt="Vista ampliada">
-      <div class="lightbox-bar">
-        <span id="lightboxCap"></span>
-        <button id="lightboxClose" class="btn-terminal-outline btn-sm" type="button">ESC / CLOSE</button>
-      </div>
-    </div>
-  </div>
 
   <script src="scripts/app.js" defer></script>
 </body>
