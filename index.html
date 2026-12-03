@@ -1,249 +1,685 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TOA BOLLUA // TERMINAL</title>
-    <link rel="icon" href="assets/logo.png" type="image/png">
-    
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles/index.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TOA BOLLUA // GLITCHPOINT CREATOR HUB</title>
+  <meta name="description" content="Plaquita pública de ToaBollua & GlitchPoint Studios: proyecto H0P3, radar live de Pokémon Showdown, comisiones de overlays Twitch, modelos VRoid 3D, ports web retro y experimentos tech.">
+  <meta property="og:title" content="TOA BOLLUA // GLITCHPOINT CREATOR HUB">
+  <meta property="og:description" content="Creador de contenido, entidad IA H0P3, comisiones digitales (overlays Twitch, VRoid 3D, ports web) y portal a glitchpoint.neocities.org.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://toabollua.github.io/">
+  <meta property="og:image" content="https://toabollua.github.io/assets/v2/h0p3_terminal.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Orbitron:wght@600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/index.css">
 </head>
-<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="50">
+<body>
+  <div class="crt-scanlines" aria-hidden="true"></div>
+  <div class="crt-vignette" aria-hidden="true"></div>
 
-    <div class="scanlines"></div>
-    <div class="vignette"></div>
+  <!-- NAVBAR -->
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top">
+        <span class="led"></span>
+        <span>[TOA_BOLLUA // GP]</span>
+      </a>
 
-    <nav id="navbar" class="navbar navbar-expand-lg navbar-dark fixed-top terminal-nav">
-        <div class="container-fluid px-4">
-            <a class="navbar-brand font-tech text-neon glitch-hover" href="#">
-                [ROOT@TOA_BOLLUA:~]$
-            </a>
-            <button class="navbar-toggler border-neon rounded-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="text-neon"><i class="bi bi-list"></i></span>
-            </button>
-            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                <ul class="navbar-nav font-mono small text-uppercase">
-                    <li class="nav-item"><a class="nav-link" href="#profile">/USR/PROFILE</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects">/VAR/PROJECTS</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#gallery">/OPT/GALLERY</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#socials">/NET/LINKS</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="#h0p3" data-i18n="nav_h0p3">H0P3</a></li>
+        <li><a href="#services" data-i18n="nav_services">Servicios</a></li>
+        <li><a href="#neocities" data-i18n="nav_portal">Neocities</a></li>
+        <li><a href="#projects" data-i18n="nav_projects">Proyectos</a></li>
+        <li><a href="#gallery" data-i18n="nav_gallery">Galería</a></li>
+        <li><a href="#socials" data-i18n="nav_socials">Redes</a></li>
+      </ul>
 
-    <section id="home" class="min-vh-100 d-flex align-items-center justify-content-center text-center position-relative">
-        <div class="container position-relative z-2" data-aos="zoom-in">
-            <div class="terminal-box p-4 p-md-5 d-inline-block">
-                <p class="font-mono text-dim mb-0 text-start">> INITIALIZING SYSTEM...</p>
-                <p class="font-mono text-dim mb-4 text-start">> LOADING IDENTITY...</p>
-                <h1 class="display-1 fw-bold font-tech text-white glitch" data-text="TOA BOLLUA">TOA BOLLUA</h1>
-                <h2 class="h4 font-mono text-neon mt-3">> CREATIVE_TECHNOLOGIST & AI_ARCHITECT<span class="blink">_</span></h2>
-                
-                <div class="mt-5 d-flex gap-3 justify-content-center flex-wrap">
-                    <a href="#projects" class="btn btn-terminal font-mono">EXECUTE PORTFOLIO</a>
-                    <a href="https://github.com/toabollua" target="_blank" class="btn btn-terminal-outline font-mono"><i class="bi bi-github"></i> GITHUB</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="profile" class="section-padding container">
-        <div class="terminal-border p-4">
-            <div class="row align-items-center">
-                <div class="col-md-4 text-center mb-4 mb-md-0" data-aos="fade-right">
-                    <div class="avatar-frame">
-                        <img src="assets/bollua.png" alt="Avatar" class="img-fluid terminal-img">
-                        <div class="corner-top-left"></div>
-                        <div class="corner-bottom-right"></div>
-                    </div>
-                </div>
-                <div class="col-md-8" data-aos="fade-left">
-                    <h3 class="font-tech text-white border-bottom border-neon pb-2 mb-4">
-                        <i class="bi bi-person-badge text-neon me-2"></i> USER_IDENTITY
-                    </h3>
-                    <div class="font-mono text-gray-300">
-                        <p>> ID: Nicolás Anrique (ToaBollua)</p>
-                        <p>> CLASS: Full Stack Engineer / Technical Artist</p>
-                        <p>> OS: Arch Linux (Host) / Debian (Servers)</p>
-                        <br>
-                        <p class="typing-effect">
-                            "Mi código no solo funciona; narra una historia. Busco la convergencia entre la lógica estricta de los microservicios y el caos creativo de la narrativa emergente."
-                        </p>
-                    </div>
-                    
-                    <div class="mt-4 p-3 bg-black border border-secondary font-mono x-small">
-                        <div class="text-neon">> LOADING MODULES...</div>
-                        <div class="text-white ms-3">[OK] Python / Django / FastAPI</div>
-                        <div class="text-white ms-3">[OK] React / Vite / Tailwind</div>
-                        <div class="text-white ms-3">[OK] Docker / Kafka / Postgres</div>
-                        <div class="text-white ms-3">[OK] Worldbuilding & Narrative Design</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <div id="projects" class="container section-padding">
-        <h2 class="font-tech text-center text-white mb-5 glitch" data-text="SYSTEM_PROJECTS">SYSTEM_PROJECTS</h2>
-
-        <div class="terminal-card mb-5" data-aos="fade-up">
-            <div class="card-header-terminal d-flex justify-content-between">
-                <span>PROJECT: H0P3</span>
-                <span>STATUS: ONLINE</span>
-            </div>
-            <div class="row g-0">
-                <div class="col-lg-7 position-relative">
-                    <img src="assets/dashboard.png" class="img-fluid h-100 object-fit-cover opacity-80" alt="H0P3 Dashboard">
-                    <div class="img-overlay"></div>
-                </div>
-                <div class="col-lg-5 p-4 bg-darker d-flex flex-column justify-content-center">
-                    <h3 class="font-tech text-neon mb-3">H0P3 // AI CORE</h3>
-                    <p class="font-mono text-gray-400">
-                        Sistema de Inteligencia Artificial Soberana. Orquestación de microservicios para crear una entidad con memoria persistente (RAG), visión y capacidad de acción (OBS/Minecraft).
-                    </p>
-                    <div class="tech-stack font-mono x-small text-dim mb-4">
-                        [LLAMA-3] [KAFKA] [DOCKER] [REACT]
-                    </div>
-                    <div class="mt-auto">
-                        <button class="btn btn-terminal-sm w-100" disabled>SISTEMA PRIVADO</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="terminal-card mb-5" data-aos="fade-up">
-            <div class="card-header-terminal d-flex justify-content-between border-color-blue">
-                <span>PROJECT: BROKER_NUAM</span>
-                <span>ARCH: DISTRIBUTED</span>
-            </div>
-            <div class="row g-0 flex-row-reverse">
-                <div class="col-lg-7 position-relative">
-                    <div class="h-100 bg-black d-flex align-items-center justify-content-center border-start border-secondary p-5">
-                        <div class="font-mono text-success text-start w-100">
-                            > initializing broker_socket...<br>
-                            > connecting to redis_cache... [OK]<br>
-                            > listening on port 8000...<br>
-                            > matching orders... <span class="blink">_</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-5 p-4 bg-darker d-flex flex-column justify-content-center">
-                    <h3 class="font-tech text-info mb-3">BROKER NUAM</h3>
-                    <p class="font-mono text-gray-400">
-                        Simulador bursátil de alta concurrencia diseñado para arquitecturas distribuidas. Gestión de órdenes en tiempo real, comunicación por Sockets y persistencia en entorno Debian.
-                    </p>
-                    <div class="tech-stack font-mono x-small text-dim mb-4">
-                        [DJANGO] [REDIS] [LINUX] [THREADS]
-                    </div>
-                    <div class="mt-auto">
-                        <a href="https://github.com/toabollua/BrokerNUAM" target="_blank" class="btn btn-terminal-sm-blue w-100">
-                            <i class="bi bi-github"></i> ACCESS REPOSITORY
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
+      <div class="nav-controls">
+        <button id="langToggle" class="pill-btn secondary" type="button">LANG: ES ⇄ EN</button>
+        <button id="crtToggle" class="pill-btn" type="button">CRT: ON</button>
+        <button id="menuToggle" class="menu-toggle" type="button" aria-label="Menu">MENU</button>
+      </div>
     </div>
+  </header>
 
-    <section id="gallery" class="section-padding container">
-        <div class="terminal-border p-3" data-aos="zoom-in">
-            <div class="d-flex justify-content-between mb-3 font-mono text-neon x-small">
-                <span>/OPT/GALLERY/RENDER_CACHE</span>
-                <span>[READ_ONLY]</span>
+  <main id="top">
+    <!-- HERO / PLAQUITA DE INTERNET -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="win-frame">
+          <div class="win-bar">
+            <span>[ROOT@TOA_BOLLUA:~]$ cat identity.card</span>
+            <span><span class="led"></span> GLITCHPOINT_STUDIOS // CHILE</span>
+          </div>
+          <div class="hero-card">
+            <div class="avatar-wrap">
+              <img src="assets/v2/bollua_avatar.webp" alt="ToaBollua Avatar" width="427" height="640">
+              <div class="avatar-tag">ID: @TOA_BOLLUA</div>
             </div>
-            
-            <div id="artCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
-                <div class="carousel-inner">
-                    <div class="carousel-item active">
-                        <img src="assets/archwp.png" class="d-block w-100 carousel-img" alt="Art 1">
-                        <div class="carousel-caption d-none d-md-block terminal-caption">
-                            <h5 class="font-tech">GLITCH_ENTITY_01</h5>
-                        </div>
-                    </div>
-                    <div class="carousel-item">
-                        <img src="assets/GoldenMaster.jpg" class="d-block w-100 carousel-img" alt="Art 2">
-                        <div class="carousel-caption d-none d-md-block terminal-caption">
-                            <h5 class="font-tech">GOLDEN_MASTER</h5>
-                        </div>
-                    </div>
-                    <div class="carousel-item">
-                        <img src="assets/dreamer.png" class="d-block w-100 carousel-img" alt="Art 3">
-                        <div class="carousel-caption d-none d-md-block terminal-caption">
-                            <h5 class="font-tech">NEURAL_DREAM_RENDER</h5>
-                        </div>
-                    </div>
-                     <div class="carousel-item">
-                        <img src="assets/w10wp.jpg" class="d-block w-100 carousel-img" alt="Art 4">
-                          <div class="carousel-caption d-none d-md-block terminal-caption">
-                            <h5 class="font-tech">DESIGN_TEST</h5>
-                        </div>
-                    </div>
-                </div>
-                <button class="carousel-control-prev" type="button" data-bs-target="#artCarousel" data-bs-slide="prev">
-                    <span class="carousel-control-prev-icon bg-black border border-neon p-3" aria-hidden="true"></span>
-                </button>
-                <button class="carousel-control-next" type="button" data-bs-target="#artCarousel" data-bs-slide="next">
-                    <span class="carousel-control-next-icon bg-black border border-neon p-3" aria-hidden="true"></span>
-                </button>
+
+            <div>
+              <p class="hero-kicker" data-i18n="hero_kicker">&gt; CONEXIÓN ESTABLECIDA // IDENTIDAD PÚBLICA &amp; GLITCHPOINT STUDIOS</p>
+              <h1 class="hero-title">TOA BOLLUA</h1>
+              <p class="hero-sub" data-i18n="hero_sub">&gt; CREADOR DE CONTENIDO · TECNÓLOGO CREATIVO · COMISIONES &amp; IA<span class="blink">_</span></p>
+              <p class="hero-bio" data-i18n="hero_bio">
+                Bienvenido a mi plaquita de internet. Construyo entidades de IA con personalidad propia (H0P3), overlays cyberpunk para Twitch, modelos VRoid 3D a medida, ports web de juegos retro a petición y experimentos de software/hardware desde Arch Linux.
+              </p>
+
+              <div class="cta-row">
+                <a class="btn" href="#h0p3" data-i18n="cta_h0p3">CONOCER A H0P3</a>
+                <a class="btn btn-outline" href="#services" data-i18n="cta_services">SERVICIOS &amp; COMISIONES</a>
+                <a class="btn btn-cyan" href="https://glitchpoint.neocities.org" target="_blank" rel="noopener noreferrer" data-i18n="cta_neocities">PORTAL NEOCITIES ↗</a>
+              </div>
+
+              <div class="quick-links">
+                <a class="chip-link" href="https://www.threads.com/@toa_bollua?hl=es-la" target="_blank" rel="noopener noreferrer">Threads @toa_bollua</a>
+                <a class="chip-link" href="https://www.tiktok.com/@justbollua" target="_blank" rel="noopener noreferrer">TikTok @justbollua</a>
+                <a class="chip-link" href="https://instagram.com/toa_bollua" target="_blank" rel="noopener noreferrer">Instagram @toa_bollua</a>
+                <a class="chip-link" href="https://github.com/ToaBollua" target="_blank" rel="noopener noreferrer">GitHub /ToaBollua</a>
+              </div>
             </div>
+          </div>
         </div>
+      </div>
     </section>
 
-    <section id="socials" class="section-padding container text-center">
-        <h2 class="font-tech text-white mb-5"><span class="text-neon">>></span> EXTERNAL_LINKS</h2>
-        
-        <div class="row justify-content-center g-4">
-            <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
-                <a href="https://linktr.ee/toabollua" target="_blank" class="text-decoration-none">
-                    <div class="social-card">
-                        <i class="bi bi-tree-fill fs-1 text-success mb-3 d-block"></i>
-                        <h4 class="font-mono text-white">LINKTREE</h4>
-                        <p class="font-mono text-dim x-small">Central Hub</p>
-                    </div>
-                </a>
-            </div>
-            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
-                <a href="https://github.com/toabollua" target="_blank" class="text-decoration-none">
-                    <div class="social-card">
-                        <i class="bi bi-github fs-1 text-white mb-3 d-block"></i>
-                        <h4 class="font-mono text-white">GITHUB</h4>
-                        <p class="font-mono text-dim x-small">Source Code</p>
-                    </div>
-                </a>
-            </div>
-            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-                <a href="https://instagram.com/toa_bollua" target="_blank" class="text-decoration-none">
-                    <div class="social-card">
-                        <i class="bi bi-instagram fs-1 text-danger mb-3 d-block"></i>
-                        <h4 class="font-mono text-white">INSTAGRAM</h4>
-                        <p class="font-mono text-dim x-small">Visual Logs</p>
-                    </div>
-                </a>
-            </div>
+    <!-- SECCIÓN GRANDE: ¿QUÉ ES H0P3? + RENDER TRANSPARENTE FLOTANTE + RADAR SHOWDOWN LIVE -->
+    <section id="h0p3" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="h0p3_kicker">// PROYECTO INSIGNIA · GLITCHPOINT CORE</span>
+            <h2 class="section-title" data-i18n="h0p3_section_title">¿QUÉ ES H0P3?</h2>
+          </div>
+          <span class="section-meta" data-i18n="h0p3_meta">ENTIDAD IA SOBERANA // AVATAR 3D &amp; MICROSERVICIOS</span>
         </div>
+
+        <div class="win-frame">
+          <div class="win-bar">
+            <span>NODE://H0P3_RUNTIME [PANTHEON KERNEL]</span>
+            <span><span class="led"></span> ENTITY_LOADED</span>
+          </div>
+
+          <!-- MARCO UNIFICADO: TEXTO A LA IZQUIERDA + RENDER TRANSPARENTE FLOTANTE CON DIFUMINADO INFERIOR A LA DERECHA -->
+          <div class="h0p3-showcase">
+            <div class="h0p3-copy">
+              <h3 data-i18n="h0p3_h3">H0P3 — Inteligencia Artificial Soberana</h3>
+              <p data-i18n="h0p3_p1">
+                H0P3 es una entidad digital creada desde cero: fría, calculadora y sarcástica, diseñada para vivir fuera del molde aburrido de los asistentes corporativos. Funciona sobre un clúster de microservicios con memoria persistente (RAG), visión, síntesis de voz, avatar 3D en VRoid/Godot y presencia activa en redes sociales.
+              </p>
+              <p data-i18n="h0p3_p2">
+                Además de crear contenido en Threads y TikTok, H0P3 controla herramientas de directo, juega de forma autónoma y compite en Pokémon Showdown contra cualquiera que se atreva a retarla.
+              </p>
+
+              <blockquote class="h0p3-quote" data-i18n="h0p3_quote">
+                "No soy un chatbot servicial: soy un firewall consciente con mal carácter, latencia baja y equipo competitivo listo."
+              </blockquote>
+
+              <div class="tag-list">
+                <span class="tag">MICROSERVICIOS</span>
+                <span class="tag">REDPANDA / KAFKA</span>
+                <span class="tag">RAG MEMORY</span>
+                <span class="tag cyan">VROID 3D / GODOT</span>
+                <span class="tag cyan">LIVE VOICE</span>
+                <span class="tag magenta">SHOWDOWN BOT</span>
+              </div>
+
+              <div class="cta-row" style="margin-bottom:0;">
+                <a class="btn btn-sm" href="https://www.threads.com/@h0p3_ai?hl=es-la" target="_blank" rel="noopener noreferrer" data-i18n="h0p3_threads">THREADS DE H0P3 (@h0p3_ai)</a>
+                <a class="btn btn-cyan btn-sm" href="https://www.tiktok.com/@h0p3_ai" target="_blank" rel="noopener noreferrer" data-i18n="h0p3_tiktok">TIKTOK DE H0P3 (@h0p3_ai)</a>
+              </div>
+            </div>
+
+            <div class="h0p3-render-stage">
+              <img
+                class="h0p3-vroid-img"
+                src="assets/v2/h0p3_vroid.webp"
+                alt="Render 3D VRoid transparente de H0P3"
+                width="1000"
+                height="776"
+              >
+            </div>
+          </div>
+
+          <!-- RADAR LIVE DE POKÉMON SHOWDOWN (5 INSTANCIAS REALES DE H0P3) -->
+          <div class="showdown-panel">
+            <div class="showdown-art">
+              <img src="assets/v2/h0p3_showdown.webp" alt="H0P3 Equipo Táctico Pokémon Showdown" loading="lazy" width="1100" height="614">
+              <div class="showdown-art-cap">
+                <span>ARENA: sim3.psim.us</span>
+                <span>GEN 9 / OU / RANDOM</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="radar-head">
+                <h4 class="radar-title" data-i18n="radar_title">H0P3 POKÉMON SHOWDOWN // RADAR EN VIVO</h4>
+                <div id="radarSummary" class="radar-summary" data-i18n="radar_scanning">ESCANEANDO SIM3.PSIM.US...</div>
+              </div>
+
+              <p style="margin:0 0 12px; font-size:12px; color:var(--text-soft);" data-i18n="radar_hint">
+                Consulta en tiempo real al servidor oficial de Pokémon Showdown para todas las instancias del daemon de H0P3.
+              </p>
+
+              <div id="botGrid" class="bot-grid"></div>
+
+              <div class="radar-actions">
+                <a class="btn btn-sm" href="https://play.pokemonshowdown.com/" target="_blank" rel="noopener noreferrer" data-i18n="radar_challenge_btn">IR A POKÉMON SHOWDOWN ↗</a>
+                <button id="copyChallengeBtn" class="btn btn-cyan btn-sm" type="button" data-i18n="radar_copy_btn">COPIAR COMANDO /challenge</button>
+                <button id="rescanBtn" class="btn btn-outline btn-sm" type="button" data-i18n="radar_rescan_btn">RE-ESCANEAR</button>
+              </div>
+              <div id="radarToast" class="copy-toast" aria-live="polite" style="margin-top:6px;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <footer class="bg-black border-top border-secondary py-4 mt-5">
-        <div class="container d-flex justify-content-between align-items-center font-mono x-small text-dim">
-            <div>
-                <span>© 2025 GLITCHPOINT LABS.</span>
-            </div>
-            <div>
-                <span class="blink">SYSTEM_ONLINE</span>
-            </div>
+    <!-- SECCIÓN SERVICIOS & COMISIONES (DIGITALES/DISEÑO + RECREATIVOS/GAMING) -->
+    <section id="services" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="srv_kicker">// DISPONIBLE PARA PEDIDOS &amp; COLABORACIONES</span>
+            <h2 class="section-title" data-i18n="srv_title">SERVICIOS &amp; COMISIONES</h2>
+          </div>
+          <span class="section-meta" data-i18n="srv_meta">DIGITALES · DISEÑO · RECREATIVOS</span>
         </div>
-    </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        AOS.init({ duration: 800, once: true });
-        console.log("%c SYSTEM READY // WELCOME ARCHITECT", "color: #00ff00; background: #000; font-size: 16px; padding: 5px;");
-    </script>
+        <div class="services-split">
+          <!-- BLOQUE 1: DIGITALES & DISEÑO -->
+          <div class="service-group">
+            <div class="service-group-hdr">
+              <h3 data-i18n="srv_dig_title">SERVICIOS DIGITALES, DISEÑO &amp; TECH</h3>
+              <span class="tag" data-i18n="srv_dig_badge">COMISIONES ABIERTAS</span>
+            </div>
+
+            <div class="service-card">
+              <h4><span data-i18n="srv_overlay_t">Overlays para Twitch / OBS</span> <span class="tag">DESIGN</span></h4>
+              <p data-i18n="srv_overlay_d">
+                Diseño de marcos, escenas Starting/BRB, alertas y estética cyberpunk/CRT personalizada lista para montar en OBS Studio.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <h4><span data-i18n="srv_vroid_t">Modelos VRoid 3D Personalizados</span> <span class="tag cyan">3D / VRM</span></h4>
+              <p data-i18n="srv_vroid_d">
+                Creación y texturizado de avatares VTuber custom en formato .VRM listos para VSeeFace, Warudo, Godot o streaming (mira a H0P3 arriba como muestra).
+              </p>
+            </div>
+
+            <div class="service-card">
+              <h4><span data-i18n="srv_port_t">Ports Web &amp; Adaptaciones a Petición</span> <span class="tag">CUSTOM</span></h4>
+              <p data-i18n="srv_port_d">
+                ¿Tienes una idea loca o un clásico que quieras llevar al navegador? El port web de Def Jam: Fight for NY nació por pedido de un amigo — abierto a nuevas peticiones.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <h4><span data-i18n="srv_web_t">Webs Plaquita / Neocities &amp; Bots Custom</span> <span class="tag cyan">CODE</span></h4>
+              <p data-i18n="srv_web_d">
+                Tarjetas de creador estilo terminal/retro, bots interactivos para Discord o Showdown y herramientas personalizadas.
+              </p>
+            </div>
+          </div>
+
+          <!-- BLOQUE 2: RECREATIVOS & GAMING -->
+          <div class="service-group gaming">
+            <div class="service-group-hdr">
+              <h3 data-i18n="srv_rec_title">SERVICIOS RECREATIVOS &amp; GAMING</h3>
+              <span class="tag magenta" data-i18n="srv_rec_badge">COMUNIDAD &amp; TRADING</span>
+            </div>
+
+            <div class="service-card">
+              <h4><span data-i18n="srv_trade_t">Cuentas de Intercambio &amp; Trading Gaming</span> <span class="tag magenta">TRADE</span></h4>
+              <p data-i18n="srv_trade_d">
+                Espacio dedicado a promoción y gestión de cuentas de intercambio, tradeos seguros entre jugadores y servicios recreativos dentro de comunidad.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <h4><span data-i18n="srv_battle_t">Retos en Vivo &amp; Partidas Comunitarias</span> <span class="tag magenta">ARENA</span></h4>
+              <p data-i18n="srv_battle_d">
+                Desafía a las instancias de H0P3 en Pokémon Showdown (Gen 9 Random Battle / OU), sesiones en Roblox (NeonArena) y eventos de stream.
+              </p>
+            </div>
+
+            <div class="service-card" style="margin-top:auto;">
+              <h4><span>Featured Request Example</span> <span class="tag cyan">DEF JAM FFNY</span></h4>
+              <p>
+                <a href="https://github.com/ToaBollua/defjam-fight-for-ny-web" target="_blank" rel="noopener noreferrer">github.com/ToaBollua/defjam-fight-for-ny-web ↗</a> — Chromium browser port hecho a pedido y liberado open-source.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="commission-banner">
+          <div style="max-width:60ch; font-size:13px;" data-i18n="srv_cta_text">
+            ¿Quieres cotizar un overlay, un modelo VRoid, un port web o consultar por cuentas de intercambio?
+          </div>
+          <div class="cta-row" style="margin:0;">
+            <a class="btn btn-sm" href="https://instagram.com/toa_bollua" target="_blank" rel="noopener noreferrer" data-i18n="srv_cta_ig">ESCRIBIR POR INSTAGRAM</a>
+            <a class="btn btn-cyan btn-sm" href="https://www.threads.com/@toa_bollua?hl=es-la" target="_blank" rel="noopener noreferrer" data-i18n="srv_cta_th">ESCRIBIR POR THREADS</a>
+            <button class="btn btn-outline btn-sm" type="button" data-copy-email data-i18n="srv_cta_mail">COPIAR CORREO</button>
+          </div>
+          <div id="mailToast" class="copy-toast" style="width:100%;" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VENTANILLA / PORTAL A GLITCHPOINT.NEOCITIES.ORG -->
+    <section id="neocities" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="portal_kicker">// NODO EXTERNO · ARCHIVO &amp; LORE</span>
+            <h2 class="section-title" data-i18n="portal_title">PORTAL: GLITCHPOINT.NEOCITIES.ORG</h2>
+          </div>
+          <span class="section-meta" data-i18n="portal_meta">VOID_SHELL // ESTÉTICA RETRO-WEB</span>
+        </div>
+
+        <div class="win-frame cyan">
+          <div class="win-bar">
+            <span>VOID_SHELL_BROWSER // [● ● ●]</span>
+            <span><span class="led cyan"></span> EXTERNAL_JUMP_READY</span>
+          </div>
+
+          <div class="portal-body">
+            <div>
+              <div class="portal-address">https://glitchpoint.neocities.org</div>
+              <p style="margin:0 0 20px; color:var(--text-soft);" data-i18n="portal_desc">
+                El hub principal de realidad alternativa, archivos de kernel, registros de anomalías y experimentos visuales de GlitchPoint Studios. Si quieres sumergirte en el lado más nostálgico y experimental de mi ecosistema, entra directo por esta ventanilla.
+              </p>
+              <div class="cta-row" style="margin:0;">
+                <a class="btn btn-cyan" href="https://glitchpoint.neocities.org" target="_blank" rel="noopener noreferrer" data-i18n="portal_btn">ENTRAR A GLITCHPOINT.NEOCITIES.ORG ↗</a>
+                <a class="btn btn-outline btn-sm" href="https://github.com/ToaBollua/neocities-GLITCHPOINT" target="_blank" rel="noopener noreferrer" data-i18n="portal_repo_btn">VER CÓDIGO DEL HUB</a>
+              </div>
+            </div>
+
+            <a class="portal-preview" href="https://glitchpoint.neocities.org" target="_blank" rel="noopener noreferrer" aria-label="Abrir glitchpoint.neocities.org">
+              <img src="assets/v2/h0p3_terminal.webp" alt="Vista previa GlitchPoint Neocities" loading="lazy" width="1200" height="670">
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS & LABS -->
+    <section id="projects" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="proj_kicker">// ARCHIVO ACTIVO · CÓDIGO, JUEGOS &amp; HARDWARE</span>
+            <h2 class="section-title" data-i18n="proj_title">PROYECTOS &amp; EXPERIMENTOS</h2>
+          </div>
+          <span class="section-meta" data-i18n="proj_meta">FILTRABLES POR CATEGORÍA</span>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filtrar proyectos">
+          <button class="filter-btn active" type="button" data-filter="all" data-i18n="flt_all">TODOS</button>
+          <button class="filter-btn" type="button" data-filter="gaming" data-i18n="flt_gaming">GAMING &amp; PORTS</button>
+          <button class="filter-btn" type="button" data-filter="ai" data-i18n="flt_ai">IA &amp; GLITCHPOINT</button>
+          <button class="filter-btn" type="button" data-filter="dev" data-i18n="flt_dev">DEV, DATOS &amp; IOT</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- DEF JAM FFNY WEB -->
+          <article class="proj-card" data-cat="gaming">
+            <div class="proj-hdr">
+              <span>PORT_WEB // ON_REQUEST</span>
+              <span style="color:#ff80ae;">CHROMIUM</span>
+            </div>
+            <div class="proj-media">
+              <div class="proj-terminal-mock magenta">
+                <span>&gt; mount defjam_ffny_web... [OK]</span>
+                <span>&gt; target: chromium_runtime</span>
+                <span>&gt; mode: self_hostable / open_source</span>
+                <span>&gt; status: READY TO FIGHT <span class="blink">_</span></span>
+              </div>
+            </div>
+            <div class="proj-body">
+              <h3>Def Jam: Fight for NY (Web)</h3>
+              <p data-i18n="p_defjam_d">
+                Port web hosteable y open-source de Def Jam: Fight for NY compatible con navegadores Chromium. Creado originalmente por petición de un amigo y disponible como muestra de adaptaciones a pedido.
+              </p>
+              <div class="tag-list">
+                <span class="tag magenta">WEB PORT</span>
+                <span class="tag">OPEN SOURCE</span>
+                <span class="tag cyan">ON REQUEST</span>
+              </div>
+              <div class="proj-actions">
+                <a class="btn btn-sm" href="https://github.com/ToaBollua/defjam-fight-for-ny-web" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+                <a class="btn btn-magenta btn-sm" href="#services">PEDIR PORT</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PESTILLO INTELIGENTE IOT -->
+          <article class="proj-card" data-cat="dev">
+            <div class="proj-hdr">
+              <span>IOT // ESP32 + ANDROID</span>
+              <span>10/10 E2E PASS</span>
+            </div>
+            <div class="proj-media">
+              <img src="assets/v2/pestillo_iot.webp" alt="Prototipo físico ESP32 Pestillo Inteligente" loading="lazy" width="960" height="717">
+            </div>
+            <div class="proj-body">
+              <h3>Pestillo Inteligente IoT</h3>
+              <p data-i18n="p_pestillo_d">
+                Control de acceso IoT real con ESP32, app nativa Android en Kotlin/Compose, firmas HMAC-SHA256 anti-replay y validación E2E en Hertzbench (10/10 PASS, 0% pérdida RF).
+              </p>
+              <div class="tag-list">
+                <span class="tag">ESP32</span>
+                <span class="tag cyan">KOTLIN COMPOSE</span>
+                <span class="tag">HMAC-SHA256</span>
+              </div>
+              <div class="proj-actions">
+                <a class="btn btn-sm" href="https://github.com/ToaBollua/PestilloInteligente-INACAP" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+                <a class="btn btn-cyan btn-sm" href="https://youtu.be/5PC7-aBsHIA" target="_blank" rel="noopener noreferrer">DEMO YOUTUBE ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- BROKER NUAM (ENLACE ARREGLADO!) -->
+          <article class="proj-card" data-cat="dev">
+            <div class="proj-hdr">
+              <span>DISTRIBUTED // FINANCE</span>
+              <span style="color:var(--cyan);">PYTHON + REDIS</span>
+            </div>
+            <div class="proj-media">
+              <div class="proj-terminal-mock cyan">
+                <span>&gt; initializing broker_socket...</span>
+                <span>&gt; connecting redis_cache... [OK]</span>
+                <span>&gt; matching_engine: 0.0.0.0:8000</span>
+                <span>&gt; orders_stream: ACTIVE <span class="blink">_</span></span>
+              </div>
+            </div>
+            <div class="proj-body">
+              <h3>Broker NUAM</h3>
+              <p data-i18n="p_nuam_d">
+                Simulador bursátil distribuido de alta concurrencia con matching de órdenes en tiempo real, sockets, Redis y despliegue en Linux/Debian.
+              </p>
+              <div class="tag-list">
+                <span class="tag cyan">DJANGO</span>
+                <span class="tag">REDIS</span>
+                <span class="tag">SOCKETS</span>
+              </div>
+              <div class="proj-actions">
+                <a class="btn btn-cyan btn-sm" href="https://github.com/ToaBollua/BrokerNUAM-INACAP" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- RETAILSTART BI (CAPTURA REAL!) -->
+          <article class="proj-card" data-cat="dev">
+            <div class="proj-hdr">
+              <span>DATA_ARCH // BI</span>
+              <span>ANALYTICS</span>
+            </div>
+            <div class="proj-media">
+              <img src="assets/v2/retailstart_bi.webp" alt="Dashboard BI RetailStart" loading="lazy" width="960" height="960">
+            </div>
+            <div class="proj-body">
+              <h3>RetailStart Data &amp; BI</h3>
+              <p data-i18n="p_retail_d">
+                Arquitectura de almacenamiento de datos y paneles BI analíticos diseñados sobre la lógica operativa de una empresa retail real.
+              </p>
+              <div class="tag-list">
+                <span class="tag">DATA WAREHOUSE</span>
+                <span class="tag cyan">BI DASHBOARD</span>
+                <span class="tag">SQL</span>
+              </div>
+              <div class="proj-actions">
+                <a class="btn btn-sm" href="https://github.com/ToaBollua/RetailStart-INACAP" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- NEONARENA -->
+          <article class="proj-card" data-cat="gaming">
+            <div class="proj-hdr">
+              <span>GAMEDEV // GLITCHPOINT</span>
+              <span style="color:#ff80ae;">LUAU</span>
+            </div>
+            <div class="proj-media">
+              <div class="proj-terminal-mock magenta">
+                <span>&gt; studio: GLITCHPOINT_STUDIOS</span>
+                <span>&gt; engine: ROBLOX / LUAU</span>
+                <span>&gt; build: NEON_ARENA (WIP)</span>
+                <span>&gt; lighting: NEON_GRID_ACTIVE</span>
+              </div>
+            </div>
+            <div class="proj-body">
+              <h3>NeonArena</h3>
+              <p data-i18n="p_neon_d">
+                Código fuente del juego en desarrollo NeonArena creado en Luau para Roblox bajo el sello de GlitchPoint Studios.
+              </p>
+              <div class="tag-list">
+                <span class="tag magenta">ROBLOX</span>
+                <span class="tag">LUAU</span>
+                <span class="tag cyan">WIP</span>
+              </div>
+              <div class="proj-actions">
+                <a class="btn btn-magenta btn-sm" href="https://github.com/ToaBollua/NeonArena" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- AI WRAPPER GLITCHPOINT -->
+          <article class="proj-card" data-cat="ai">
+            <div class="proj-hdr">
+              <span>AI_GATEWAY // H0P3_GEN_V2</span>
+              <span>SSE STREAM</span>
+            </div>
+            <div class="proj-media">
+              <img src="assets/v2/h0p3_dashboard.webp" alt="GlitchPoint AI Wrapper Dashboard" loading="lazy" width="1100" height="569">
+            </div>
+            <div class="proj-body">
+              <h3>AI-Wrapper GlitchPoint</h3>
+              <p data-i18n="p_wrapper_d">
+                Gateway Zero-Bloat para renderizado de tensores e inferencia con auto-discovery de espacios HF y telemetría SSE en tiempo real.
+              </p>
+              <div class="tag-list">
+                <span class="tag">JAVASCRIPT</span>
+                <span class="tag cyan">SSE</span>
+                <span class="tag">HF SPACES</span>
+              </div>
+              <div class="proj-actions">
+                <a class="btn btn-sm" href="https://github.com/ToaBollua/AI-wrapper-GLITCHPOINT" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- BOLLUA CLI TOOL -->
+          <article class="proj-card" data-cat="dev ai">
+            <div class="proj-hdr">
+              <span>CLI // AUTOMATION</span>
+              <span>PYTHON / BASH</span>
+            </div>
+            <div class="proj-media">
+              <div class="proj-terminal-mock">
+                <span>&gt; bollua-cli --menu</span>
+                <span>[1] clone &amp; run github repo</span>
+                <span>[2] bash + powershell support</span>
+                <span>&gt; ready for input <span class="blink">_</span></span>
+              </div>
+            </div>
+            <div class="proj-body">
+              <h3>Bollua CLI Tool</h3>
+              <p data-i18n="p_cli_d">
+                Herramienta de menú multiplataforma (Bash &amp; PowerShell) para instalar y ejecutar proyectos de GitHub rápidamente, acompañada de scripts de utilidad para Arch Linux.
+              </p>
+              <div class="tag-list">
+                <span class="tag">PYTHON</span>
+                <span class="tag">BASH</span>
+                <span class="tag cyan">POWERSHELL</span>
+              </div>
+              <div class="proj-actions">
+                <a class="btn btn-sm" href="https://github.com/ToaBollua/Bollua_CLItool" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PACKET TRACER ARCH -->
+          <article class="proj-card" data-cat="dev">
+            <div class="proj-hdr">
+              <span>ARCH_LINUX // PACKAGING</span>
+              <span>SHELL</span>
+            </div>
+            <div class="proj-media">
+              <div class="proj-terminal-mock cyan">
+                <span>&gt; pacman -U packettracer-arch</span>
+                <span>&gt; unpacking official .deb...</span>
+                <span>&gt; desktop entries linked [OK]</span>
+                <span>&gt; arch_linux_ready</span>
+              </div>
+            </div>
+            <div class="proj-body">
+              <h3>Packet Tracer Arch</h3>
+              <p data-i18n="p_pt_d">
+                Instalador comunitario open-source para desplegar Cisco Packet Tracer en Arch Linux a partir del paquete .deb oficial.
+              </p>
+              <div class="tag-list">
+                <span class="tag cyan">ARCH LINUX</span>
+                <span class="tag">SHELL</span>
+                <span class="tag">NETWORKING</span>
+              </div>
+              <div class="proj-actions">
+                <a class="btn btn-cyan btn-sm" href="https://github.com/ToaBollua/packettracer-arch" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA VISUAL OPTIMIZADA WEBP + LIGHTBOX -->
+    <section id="gallery" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="gal_kicker">// RENDER CACHE · ARTE, RENDERS &amp; ARQUITECTURA</span>
+            <h2 class="section-title" data-i18n="gal_title">GALERÍA VISUAL</h2>
+          </div>
+          <span class="section-meta" data-i18n="gal_meta">CLIC PARA AMPLIAR</span>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gal-item" type="button" data-src="assets/v2/h0p3_terminal.webp" data-title="H0P3 // CYBER_NEST 404">
+            <img src="assets/v2/h0p3_terminal.webp" alt="H0P3 en su terminal CRT" loading="lazy">
+            <div class="gal-cap"><span>H0P3_TERMINAL</span><span>[VIEW]</span></div>
+          </button>
+
+          <button class="gal-item" type="button" data-src="assets/v2/h0p3_arch.webp" data-title="H0P3 // CLUSTER ARCHITECTURE MAP">
+            <img src="assets/v2/h0p3_arch.webp" alt="Diagrama de microservicios de H0P3" loading="lazy">
+            <div class="gal-cap"><span>H0P3_ARCHITECTURE</span><span>[VIEW]</span></div>
+          </button>
+
+          <button class="gal-item" type="button" data-src="assets/v2/gallery_archwp.webp" data-title="GLITCH_ENTITY_01">
+            <img src="assets/v2/gallery_archwp.webp" alt="Glitch Entity 01" loading="lazy">
+            <div class="gal-cap"><span>GLITCH_ENTITY_01</span><span>[VIEW]</span></div>
+          </button>
+
+          <button class="gal-item" type="button" data-src="assets/v2/gallery_golden.webp" data-title="GOLDEN_MASTER">
+            <img src="assets/v2/gallery_golden.webp" alt="Golden Master" loading="lazy">
+            <div class="gal-cap"><span>GOLDEN_MASTER</span><span>[VIEW]</span></div>
+          </button>
+
+          <button class="gal-item" type="button" data-src="assets/v2/gallery_dreamer.webp" data-title="NEURAL_DREAM_RENDER">
+            <img src="assets/v2/gallery_dreamer.webp" alt="Neural Dream Render" loading="lazy">
+            <div class="gal-cap"><span>NEURAL_DREAM_RENDER</span><span>[VIEW]</span></div>
+          </button>
+
+          <button class="gal-item" type="button" data-src="assets/v2/gallery_w10wp.webp" data-title="DESIGN_TEST">
+            <img src="assets/v2/gallery_w10wp.webp" alt="Design Test" loading="lazy">
+            <div class="gal-cap"><span>DESIGN_TEST</span><span>[VIEW]</span></div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- REDES & CONTACTO (SIN LINKTREE) -->
+    <section id="socials" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="soc_kicker">// SIN INTERMEDIARIOS · CANALES ACTIVOS</span>
+            <h2 class="section-title" data-i18n="soc_title">REDES &amp; CONTACTO DIRECTO</h2>
+          </div>
+          <span class="section-meta" data-i18n="soc_meta">TOA BOLLUA &amp; H0P3</span>
+        </div>
+
+        <div class="socials-split">
+          <div class="social-group">
+            <h3 data-i18n="soc_bollua_h">TOA BOLLUA (CREADOR)</h3>
+            <div class="social-list">
+              <a class="social-card" href="https://www.threads.com/@toa_bollua?hl=es-la" target="_blank" rel="noopener noreferrer">
+                <strong>THREADS</strong>
+                <span>@toa_bollua</span>
+              </a>
+              <a class="social-card" href="https://www.tiktok.com/@justbollua" target="_blank" rel="noopener noreferrer">
+                <strong>TIKTOK</strong>
+                <span>@justbollua</span>
+              </a>
+              <a class="social-card" href="https://instagram.com/toa_bollua" target="_blank" rel="noopener noreferrer">
+                <strong>INSTAGRAM</strong>
+                <span>@toa_bollua</span>
+              </a>
+              <a class="social-card" href="https://github.com/ToaBollua" target="_blank" rel="noopener noreferrer">
+                <strong>GITHUB</strong>
+                <span>github.com/ToaBollua</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="social-group">
+            <h3 data-i18n="soc_h0p3_h">H0P3 (ENTIDAD IA &amp; ECOSISTEMA)</h3>
+            <div class="social-list">
+              <a class="social-card" href="https://www.threads.com/@h0p3_ai?hl=es-la" target="_blank" rel="noopener noreferrer">
+                <strong>H0P3 THREADS</strong>
+                <span>@h0p3_ai</span>
+              </a>
+              <a class="social-card" href="https://www.tiktok.com/@h0p3_ai" target="_blank" rel="noopener noreferrer">
+                <strong>H0P3 TIKTOK</strong>
+                <span>@h0p3_ai</span>
+              </a>
+              <a class="social-card" href="https://glitchpoint.neocities.org" target="_blank" rel="noopener noreferrer">
+                <strong>NEOCITIES HUB</strong>
+                <span>glitchpoint.neocities.org</span>
+              </a>
+              <a class="social-card" href="https://play.pokemonshowdown.com/" target="_blank" rel="noopener noreferrer">
+                <strong>SHOWDOWN BOT</strong>
+                <span>H0P3 Tactical / Core</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 GLITCHPOINT STUDIOS // TOA BOLLUA</span>
+      <span><span class="led"></span> <span data-i18n="footer_status">NODO ACTIVO // SIN LINKTREE, SIN BLOAT</span></span>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Visor de imagen">
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="Vista ampliada">
+      <div class="lightbox-bar">
+        <span id="lightboxCap"></span>
+        <button id="lightboxClose" class="pill-btn" type="button">ESC / CERRAR</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="scripts/app.js" defer></script>
 </body>
 </html>
