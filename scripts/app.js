@@ -94,7 +94,7 @@ const I18N = {
       "Mis perfiles activos de intercambio, kills, combates y comunidad. Si buscas tradear, coordinar partidas o retar a H0P3, entra directo desde aquí:",
     srv_wf_d: "Mi perfil oficial de trading e intercambio de ítems, mods y sets Prime en Warframe.",
     srv_eve_d: "Registro público de combates y actividad de mi piloto principal en EVE Online.",
-    srv_arena_d: "Revisa el radar en vivo de Pokémon Showdown o únete a sesiones comunitarias.",
+    srv_arena_d: "Revisa el radar en vivo de Pokémon Showdown y reta a H0P3 cuando esté despierta.",
     srv_cta: "¿Quieres cotizar un servicio web, overlay, modelo VRoid, bot de Discord, port web o coordinar tradeos?",
     srv_ig: "DM INSTAGRAM",
     srv_th: "DM THREADS",
@@ -103,25 +103,19 @@ const I18N = {
     proj_heading: "SYSTEM_PROJECTS",
     flt_all: "TODOS",
     flt_gaming: "GAMING & PORTS",
-    flt_gp: "GLITCHPOINT",
     flt_dev: "DEV, DATOS & IOT",
 
     p_defjam_d:
       "Port web hosteable y open-source de Def Jam: Fight for NY para navegadores Chromium. Creado a petición de un amigo y disponible como muestra de adaptaciones por encargo.",
+    p_defjam_req: "PEDIR PORT",
     p_pestillo_d:
-      "Control de acceso IoT con ESP32, app Android nativa (Kotlin/Compose), seguridad HMAC-SHA256 y demostración completa verificada en video.",
+      "Sistema de control de acceso IoT basado en ESP32 y aplicación Android nativa en Kotlin/Compose, con autenticación HMAC-SHA256, protección anti-replay y modo Fail-Secure.",
     p_nuam_d:
       "Simulador bursátil de alta concurrencia para arquitecturas distribuidas. Gestión de órdenes en tiempo real, comunicación por Sockets y persistencia en entorno Debian.",
     p_retail_d:
-      "Arquitectura de almacenamiento de datos y paneles analíticos BI diseñados sobre la operativa de una empresa retail.",
-    p_neon_d:
-      "Código fuente del juego en desarrollo NeonArena creado en Luau para Roblox bajo GlitchPoint Studios.",
+      "Arquitectura de almacenamiento de datos y modelado analítico diseñados sobre la lógica operativa de una empresa retail real.",
     p_wrapper_d:
-      "Gateway Zero-Bloat de inferencia con auto-discovery de espacios HF y telemetría SSE en tiempo real.",
-    p_cli_d:
-      "Herramienta de menú multiplataforma (Bash & PowerShell) para instalar y ejecutar proyectos de GitHub rápidamente.",
-    p_pt_d:
-      "Instalador comunitario open-source de Cisco Packet Tracer para Arch Linux a partir del paquete .deb oficial.",
+      "Gateway de bajo nivel y arquitectura Zero-Bloat para renderizado de tensores e inferencia, con auto-discovery de espacios HF y telemetría SSE en tiempo real.",
 
     gal_heading: "/OPT/GALLERY",
     soc_heading: "EXTERNAL_LINKS",
@@ -215,7 +209,7 @@ const I18N = {
       "My active trading, combat, and community profiles. Jump straight in to trade, match up, or challenge H0P3:",
     srv_wf_d: "My official Warframe trading profile for Prime sets, mods, and in-game items.",
     srv_eve_d: "Public killboard and combat history for my main pilot in EVE Online.",
-    srv_arena_d: "Check H0P3's live Pokémon Showdown radar or join community gaming sessions.",
+    srv_arena_d: "Check H0P3's live Pokémon Showdown radar and challenge her whenever she wakes up.",
     srv_cta: "Want a quote for a custom web page, overlay, VRoid avatar, Discord bot, web port, or trading?",
     srv_ig: "INSTAGRAM DM",
     srv_th: "THREADS DM",
@@ -224,25 +218,19 @@ const I18N = {
     proj_heading: "SYSTEM_PROJECTS",
     flt_all: "ALL",
     flt_gaming: "GAMING & PORTS",
-    flt_gp: "GLITCHPOINT",
     flt_dev: "DEV, DATA & IOT",
 
     p_defjam_d:
       "Self-hostable open-source web port of Def Jam: Fight for NY for Chromium browsers. Built on a friend's request and showcased as an on-request port.",
+    p_defjam_req: "REQUEST PORT",
     p_pestillo_d:
-      "Smart IoT access lock with ESP32, native Android app (Kotlin/Compose), HMAC-SHA256 security, and verified YouTube E2E demo.",
+      "Smart IoT access lock powered by ESP32 and a native Kotlin/Compose Android app, featuring HMAC-SHA256 signing, anti-replay protection, and Fail-Secure operation.",
     p_nuam_d:
       "High-concurrency distributed stock exchange simulator with real-time order matching, Sockets, Redis, and Debian deployment.",
     p_retail_d:
-      "Data warehousing architecture and BI analytics dashboards built around real retail operations.",
-    p_neon_d:
-      "Source code of the WIP Roblox game NeonArena built in Luau under GlitchPoint Studios.",
+      "Data warehousing architecture and analytical modeling built around real retail operations.",
     p_wrapper_d:
-      "Zero-bloat inference gateway with HF Spaces auto-discovery and real-time SSE telemetry.",
-    p_cli_d:
-      "Cross-platform CLI menu (Bash & PowerShell) for installing and running GitHub projects cleanly.",
-    p_pt_d:
-      "Open-source Arch Linux installer for Cisco Packet Tracer from the official .deb package.",
+      "Low-level zero-bloat inference & tensor rendering gateway with HF Spaces auto-discovery and real-time SSE telemetry.",
 
     gal_heading: "/OPT/GALLERY",
     soc_heading: "EXTERNAL_LINKS",
