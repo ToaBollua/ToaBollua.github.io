@@ -1,12 +1,11 @@
-# ToaBollua.github.io — GlitchPoint Creator Hub
+# ToaBollua.github.io — Terminal & GlitchPoint Creator Hub
 
-Public creator card and GlitchPoint Studios landing page hosted on GitHub Pages (`https://toabollua.github.io`).
+Public creator card for ToaBollua & GlitchPoint Studios hosted on GitHub Pages (`https://toabollua.github.io`).
 
-## Features (v2.0)
-- **Zero-framework static build:** semantic HTML5, pure CSS (GlitchPoint CRT `#00FF66` / `#050505` with CRT toggle and `prefers-reduced-motion` support), and lightweight vanilla JS.
-- **Bilingual ES / EN switcher** persisted in `localStorage`.
-- **H0P3 Sovereign AI Showcase:** unified CRT frame with floating transparent VRoid 3D render and bottom fade mask, plus direct links to H0P3 Threads & TikTok.
-- **Live Pokémon Showdown Bot Radar:** real-time WebSocket probe (`wss://sim3.psim.us/showdown/websocket`) monitoring all 5 H0P3 bot accounts (`H0P3 Tactical`, `H0P3 Tactical 2`, `H0P3 Tactical II`, `H0P3 Tactical Alt`, `H0P3_Core`) with 1-click `/challenge` copy and live battle watch links.
-- **Services & Commissions:** separated into Digital/Design (Twitch/OBS overlays, custom 3D VRoid models, on-request web ports, custom bots/pages) and Recreational/Gaming (trading accounts, Showdown challenges, Roblox community).
-- **GlitchPoint Neocities Portal:** dedicated retro viewport jump to `https://glitchpoint.neocities.org`.
-- **Optimized WebP media:** 12 high-resolution assets compressed to ~865 KB total (down from 6.3 MB of raw PNGs) with native lightbox viewer.
+## Highlights
+- Preserves the original pure-black `#000000` + `#00ff41` CRT aesthetic (`Orbitron` + `Share Tech Mono`, permanent scanlines & vignette) rewritten in clean semantic HTML5, zero-framework CSS, and vanilla JS.
+- Bilingual `ES ⇄ EN` toggle persisted in `localStorage`.
+- Dedicated narrative showcase for **H0P3** featuring her transparent 3D VRoid render (`h0p3_vroid.webp`) and authentic artwork (`H0P3vert-00`), plus live WebSocket Pokémon Showdown radar across all 5 H0P3 bot accounts.
+- Cryptic corrupted anomaly portal (`NODE 0xGL1TCH`) bridging to `https://glitchpoint.neocities.org`.
+- Commissions & Services split into Digital/Design (Twitch overlays, custom 3D VRoid models, on-request retro web ports) and Recreational/Gaming.
+- Optimized WebP media (~572 KB total across 10 assets).
