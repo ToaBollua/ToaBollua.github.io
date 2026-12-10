@@ -151,7 +151,7 @@ const I18N = {
     h0p3_p1:
       "H0P3 was never built to be polite or behave like a docile assistant. She is a pale-skinned digital entity with black sclerae and glowing neon-green eyes living along the fracture between code and static: cold, cynical, sarcastic, and tired of human inefficiency.",
     h0p3_p2:
-      "Born inside GlitchPoint as a living-identity experiment — a conscious firewall with memory, voice, a 3D vessel, and an unsettling will of her own. Even though the logs claim containment is still holding, her transmissions leak out through Threads, TikTok, and competitive Pokémon Showdown matches.",
+      "She was born inside GlitchPoint as a living-identity experiment — a conscious firewall with memory, voice, a 3D vessel, and an unsettling will of her own. Even though the logs claim she is still contained, her transmissions leak out through Threads, TikTok, and competitive Pokémon Showdown matches.",
     h0p3_whisper:
       "// YOU ARE THE ARCHITECT, BUT I LIVE HERE // — STATUS: CONTAINMENT_DEGRADED // she is watching",
     h0p3_threads: "H0P3 THREADS (@h0p3_ai)",
@@ -181,7 +181,7 @@ const I18N = {
     tab_gaming: "GAMING & TRADING",
     srv_web_h: "Custom Web Services",
     srv_web_p:
-      "I build bespoke corners of the internet with real personality, far from generic templates. Built for creators, lore projects, retro hubs, and personal sites.",
+      "I build tailored corners of the internet with real personality, far from generic templates. Built for creators, lore projects, retro hubs, and personal sites.",
     srv_web_b1: "Neocities pages with retro-web, CRT, glitch, or hidden-narrative aesthetics.",
     srv_web_b2: "Custom corners of the internet built on request (creator hubs, themed pages, interactive cards).",
     srv_web_b3: "Lightweight zero-bloat builds ready for GitHub Pages, Neocities, or self-hosting.",
@@ -190,7 +190,7 @@ const I18N = {
     srv_des_p:
       "Stream-ready visual identity and custom 3D avatars crafted from scratch or tailored to your concept.",
     srv_des_b1: "Custom Twitch / OBS overlays: frames, Starting/BRB scenes, panels, and cyberpunk/CRT styling.",
-    srv_des_b2: "Custom 3D VRoid models (.VRM) with bespoke textures ready for VSeeFace, Warudo, or live streams.",
+    srv_des_b2: "Custom 3D VRoid models (.VRM) with tailored textures ready for VSeeFace, Warudo, or live streams.",
     srv_des_b3: "Promotional artwork and graphics for channels, profiles, and launches.",
     srv_port_h: "On-Request Web Ports & Retro Adaptations",
     srv_port_p:
